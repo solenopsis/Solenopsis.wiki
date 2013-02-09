@@ -13,7 +13,7 @@ Solenopsis is a command line interface for deploying (pushing) to a Salesforce o
 * Easy integration with source control systems.  Solenopsis can easily sit atop of most source control systems and use the files maintained by them to push/pull from an org.
 * Plugability into continuous integration (CI) environments.  Since Solenopsis can deploy files located on a file system, any CI environment can be used to monitor changes from a source control system and deploy for you using Solenopsis.  As a bonus, since Solenopsis can automatically detect changes to an org, a "destructive push" can be called which will remove things from your org that are no longer part of the files in your source control system.
 
-These are just some of the highlights!
+_These are just some of the highlights!_
 
 ## Caveats
 * Solenopsis does not use or add any source control functionality - with one exception:  git status.  When Solenopsis was initially conceived, the source control system the developers used was (and is) Git.  Because  it was desired to be able to quickly push out only those changes as reflected by Git, a few useful commands were provided like git-push and git-destructive-push.  These just examine "git status" and build the appropriate manifests/deployable artifact based on what Git reports.
