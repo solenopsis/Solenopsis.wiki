@@ -16,3 +16,8 @@ Follow the directions below carefully.  Variation from these steps may result in
 2. Checkout the [repo](https://github.com/solenopsis/Solenopsis) or extract the [zip](https://github.com/solenopsis/Solenopsis/zipball/master)/[tar](https://github.com/solenopsis/Solenopsis/tarball/master)
 3. Symlink (or move) the repo to /usr/share/solenopsis/ `ln -s /path/to/checkout /usr/share/solenopsis/`
 4. Symlink the solenopsis script into a bin directory `ln -s /usr/share/solenopsis/scripts/solenosis /usr/local/bin/solenopsis`
+
+# Installing ANT libraries
+
+1. Get the ant library from your salesforce instance. Click Your Name -> Setup -> Develop -> Tools, then click Force.com Migration Tool
+2. Extract the zip file and place the `ant-salesforce.jar` in `/usr/share/solenopsis/ant/lib`
