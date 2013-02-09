@@ -2,11 +2,11 @@
 
 If you are using an RPM based system, you can build the RPM yourself with `rpmbuild` or you can use our RPM repo by adding the following file to your `/etc/yum.repos.d/` folder.
 
-`[solenopsis]
-name=Solenopsis
-baseurl=http://rpm.solenopsis.org/
-enabled=1
-gpgcheck=0`
+>[solenopsis]
+>name=Solenopsis
+>baseurl=http://rpm.solenopsis.org/
+>enabled=1
+>gpgcheck=0
 
 ## Source
 
