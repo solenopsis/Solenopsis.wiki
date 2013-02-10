@@ -31,5 +31,5 @@ Any properties defined above will override properties that Solenopsis computes f
 <tr><td>generate-objects-diff-csv</td><td/><td/><td>Generate a CSV of diffs for objects between the master and dependent environment.</td></tr>
 <tr><td>describe-metadata</td><td/><td/><td>Describe all metadata.</td></tr>
 <tr><td>list-metadata</td><td>sf.metadataTypes="Type of metadata"</td><td/><td>List metadata.  sf.metadataTypes should be a space delimited list of the types to list.  For example ApexClass.</td></tr>
-<tr><td>envs</td><td/><td/><td>Display the envs that solenopsis knows about.</td><tr>
+<tr><td>envs</td><td/><td/><td>Display the envs that solenopsis knows about.</td></tr>
 </table>
