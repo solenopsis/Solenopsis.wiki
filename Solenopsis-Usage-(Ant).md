@@ -4,6 +4,12 @@ This page describes how to use the Ant scripts for Solenopsis once you have conf
 
 `ant [-Dproperty=value]* -f [path to solenopsis ant dir]/solenopsis.xml [target]+`
 
+You may supply:
+* Zero or more properties.
+* One or more targets.
+
+Any properties defined above will override any properties that Solenopsis computes for defaults.  Typically, the one that you may override more often is `solenopsis.env.DEPENDENT`.  Specifically, doing this allows you to operate upon many different environments.
+
 ## Targets
 <table>
 <tr><th>Target</th><th>Required Properties</th><th>Optional Properties</th><th>Description</th></tr>
