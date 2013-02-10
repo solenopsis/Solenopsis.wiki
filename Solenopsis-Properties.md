@@ -1,4 +1,4 @@
-Solenopsis uses a number of Ant based properties.  These properties can be overridden from the command line via Ant -D params.  To do so, its assumed you are calling the solenopsis.xml script file manually with Ant.
+Solenopsis uses a number of Ant based properties.  These properties can be overridden from the command line via Ant -D params.  To do so, its assumed you are calling the `solenopsis.xml` script file manually with Ant.
 
 <table>
 <tr><th>Property</th><th>Values</th><th>Default Value</th><th>Description</th></tr>
