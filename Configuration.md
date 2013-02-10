@@ -24,6 +24,8 @@ solenopsis.env.MASTER=local
 solenopsis.env.DEPENDENT=org1
 solenopsis.env.local.HOME=/home/user/org1/
 
+sf.version = 26.0
+
 sf.ignoreFile = /home/user/org1/.sfdcignore</pre>
 
 <table>
@@ -33,6 +35,7 @@ sf.ignoreFile = /home/user/org1/.sfdcignore</pre>
 <tr><td>solenopsis.env.MASTER</td><td>The master environment.  Most of the time this will be `local`</td></th>
 <tr><td>solenopsis.env.DEPENDENT</td><td>The dependent environment.  This is where files will be pushed/pulled from by default</td></th>
 <tr><td>solenopsis.env.local.HOME</td><td>The directory to which files will be pulled to</td></th>
+<tr><td>sf.version</td><td>(OPTIONAL) The version of the Metadata API that you are using.</td></th>
 <tr><td>sf.ignoreFile</td><td>(OPTIONAL) A file that lists out what should not be pushed/pulled from the environment</td></th>
 </table>
 
