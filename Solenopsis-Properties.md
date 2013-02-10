@@ -1,0 +1,11 @@
+Solenopsis uses a number of Ant based properties.  These properties can be overridden from the command line via Ant -D params.  To do so, its assumed you are calling the solenopsis.xml script file manually with Ant.
+
+<table>
+<tr><th>Property</th><th>Values</th><th>Default Value</th><th>Description</th></tr>
+<tr><td>sf.trace</td><td>true or false</td><td>`false`</td><td>When calling to Salesforce, will log the SOAP messages to the console.</td></tr>
+<tr><td>sf.allowMissingFiles</td><td>true or false</td><td>true</td><td>When deploying, determines if the deploy should fail if files specified in the package.xml are missing from the deployable zip file</td></tr>
+<tr><td>sf.runAllTests</td><td>true or false</td><td>false</td><td>If set to true, when deploying run all tests</td></tr>
+<tr><td>sf.maxPoll</td><td>Milliseconds</td><td>300</td><td>Number of milliseconds to wait when polling for results of a deployment.</td><td>300</td></tr>
+<tr><td>sf.ignoreWarnings</td><td>true or false</td><td>false</td><td>If set to true, any warning and the deployment will fail and rollback.</td></tr>
+<tr><td>sf.checkOnly</td><td>true or false</td><td>false</td><td>When deploying, if true will check the validity of deployed files without making any changes.</td></tr>
+</table>
