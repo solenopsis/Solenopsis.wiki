@@ -2,15 +2,22 @@ This page describes how to use the Ant scripts for Solenopsis once you have conf
 
 ## Usage
 
-`ant [-D values] -f [path to solenopsis ant dir]/solenopsis.xml [target]`
+`ant [-Dproperty=value]* -f [path to solenopsis ant dir]/solenopsis.xml [target]+`
 
 ## Targets
 <table>
-<tr><th>Target</th><th>Properties</th><th>Description</th></tr>
-<tr><td>git-destructive-push</td><td/><td>Push git related changes from the master environment to the dependent environment (any files removed from git are removed from the dependent env)</td></tr>
-<tr><td>git-push<td/><td>Push git related changes from the master environment to the dependent environment</td></tr>
-<tr><td>file-push</td><td>sf.files2push="dir1/file1 dir2/file2"</td><td>Manually push files from the master env.  Note the space separated list</td></tr>
-<tr><td>file-destructive-push</th><td>sf.files2remove="dir1/file1 dir2/file2" sf.files2push="dir3/file3 dir4/file4"</th><td>Manually remove/push files from the master env.  Note the space separated list</td></tr>
-<tr><td>push</td><td/><td>Additive deployment from master environment to dependent environment</td></tr>
-<tr><td>destructive-push</td><td/><td>Destructive deployment from master environment to dependent environment.  This will 
+<tr><th>Target</th><th>Required Properties</th><th>Optional Properties</th><th>Description</th></tr>
+<tr><td>git-destructive-push</td><td/><td/><td>Push git related changes from the master environment to the dependent environment (any files removed from git are removed from the dependent env)</td></tr>
+<tr><td>git-push<td/><td/><td>Push git related changes from the master environment to the dependent environment</td></tr>
+<tr><td>file-push</td><td>sf.files2push="dir1/file1 dir2/file2"</td><td/><td>Manually push files from the master env.  Note the space separated list</td></tr>
+<tr><td>file-destructive-push</th><td>sf.files2remove="dir1/file1 dir2/file2" sf.files2push="dir3/file3 dir4/file4"</th><td/><td>Manually remove/push files from the master env.  Note the space separated list</td></tr>
+<tr><td>push</td><td/><td/><td>Additive deployment from master environment to dependent environment</td></tr>
+<tr><td>destructive-push</td><td/><td/><td>Destructive deployment from master environment to dependent environment.  Whatever is no longer in the master env will be removed from the dependent.  For example, classes, fields, etc.</td></tr>
+<tr><td>report-diff</td><td/><td/><td>Describe the differences between master environment and dependent environment.</td></tr>
+<tr><td>pull-full</td><td/><td/><td>Grab complete contents (folder based) from a dependent environment.</td></tr>
+<tr><td>pull-full-to-master</td><td/><td/><td>Grab complete contents (folder based) from a dependent environment to the master.</td></tr>
+<tr><td>pull</td><td/><td/><td>Grab contents (non folder based) from a dependent environment.</td></tr>
+<tr><td>pull-to-master</td><td/><td/><td>Grab contents (non folder based) from a dependent environment.</td></tr>
+<tr><td>run-test</td><td/><td>sf.testClasses="TestClass1 TestClass2" sf.logType="some log type"</td><td>Run tests in a dependent environment without deploying first.  If sf.testClasses is denoted, will run only those tests, otherwise run all tests.  sf.logType can be one of:  None, Db, Profiling, Callout or Detail</td></tr>
+<tr><td>generate-objects-csv</td><td/><td/><td>Generate CSVs for objects from the master environment</td></tr>
 </table>
