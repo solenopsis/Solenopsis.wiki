@@ -8,7 +8,9 @@ You may supply:
 * Zero or more properties.
 * One or more targets.
 
-Any properties defined above will override any properties that Solenopsis computes for defaults.  Typically, the one that you may override more often is `solenopsis.env.DEPENDENT`.  Specifically, doing this allows you to operate upon many different environments.
+Any properties defined above will override properties that Solenopsis computes for defaults.  Typically, the one that you may override more often is `solenopsis.env.DEPENDENT`.  Specifically, doing this allows you to operate upon many different environments.
+
+**_Note:  Solenopsis will always compute default properties that are "good enough" in most circumstances._**
 
 ## Targets
 <table>
