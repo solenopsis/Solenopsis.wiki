@@ -9,6 +9,6 @@ Solenopsis uses a number of Ant based properties.  These properties can be overr
 <tr><td>sf.ignoreWarnings</td><td>true or false</td><td>false</td><td>If set to true, any warning and the deployment will fail and rollback.</td></tr>
 <tr><td>sf.checkOnly</td><td>true or false</td><td>false</td><td>When deploying, if true will check the validity of deployed files without making any changes.</td></tr>
 <tr><td>sf.logType</td><td>Can be one of None, Debugonly, Db, Profiling, Callout, or Detail.</td><td>None</td><td>Debug logging level when running tests.</td></tr>
-<tr><td>sf.testClasses</td><td>Space delimited name of tests classes</td><td>""</td><td>When running tests, the name of test classes to test.</td></tr>
+<tr><td>sf.testClasses</td><td>Space delimited name of test classes</td><td>""</td><td>When running tests, the name of test classes to test.  File names can end in .cls or not.</td></tr>
 <tr><td>sf.ignoreFile</td><td>File name</td><td>""</td><td>When pushing/pulling, contains file name patterns of files to ignore.</td></tr>
 </table>
