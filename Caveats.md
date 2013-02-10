@@ -1,4 +1,8 @@
-Currently any folder based operations (email) must be created by hand (a blank file will do) in order to be able to fetch them.
+Currently any folder based operations must be created by hand (a blank file will do) in order to be able to fetch them.  The folders are:
+* dashboards
+* documents
+* email
+* reports
 
 ##Fetch Email Template Example
 We are currently working on a better way to do this
