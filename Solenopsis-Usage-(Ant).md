@@ -20,4 +20,8 @@ This page describes how to use the Ant scripts for Solenopsis once you have conf
 <tr><td>pull-to-master</td><td/><td/><td>Grab contents (non folder based) from a dependent environment.</td></tr>
 <tr><td>run-test</td><td/><td>sf.testClasses="TestClass1 TestClass2" sf.logType="some log type"</td><td>Run tests in a dependent environment without deploying first.  If sf.testClasses is denoted, will run only those tests, otherwise run all tests.  sf.logType can be one of:  None, Db, Profiling, Callout or Detail</td></tr>
 <tr><td>generate-objects-csv</td><td/><td/><td>Generate CSVs for objects from the master environment</td></tr>
+<tr><td>generate-objects-diff-csv</td><td/><td/><td>Generate a CSV of diffs for objects between the master and dependent environment.</td></tr>
+<tr><td>describe-metadata</td><td/><td/><td>Describe all metadata.</td></tr>
+<tr><td>list-metadata</td><td>sf.metadataTypes="Type of metadata"</td><td/><td>List metadata.  sf.metadataTypes should be a space delimited list of the types to list.  For example ApexClass.</td></tr>
+<tr><td>envs</td><td/><td/><td>Display the envs that solenopsis knows about.</td><tr>
 </table>
