@@ -12,7 +12,7 @@ gpgcheck=</pre>
 
 Follow the directions below carefully.  Variation from these steps may result in a setup that does not work correctly because of the python libraries.
 
-_NOTE: Steps 3 & 4 require root access.  If you are on a sudo enabled system, you can prepend the commands with `sudo` but be warned user permissions may not be correct in a multi-user scenario_
+_NOTE: Steps 3 & 4 require root access.  If you are on a sudo enabled system, you can prepend the commands with `sudo` but be warned, user permissions may not be correct in a multi-user scenario_
 
 1. Install the prerequisites of python, ant and optionally python-beatbox
 2. Checkout the [repo](https://github.com/solenopsis/Solenopsis) or extract the [zip](https://github.com/solenopsis/Solenopsis/zipball/master)/[tar](https://github.com/solenopsis/Solenopsis/tarball/master)
