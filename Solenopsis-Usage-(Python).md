@@ -34,8 +34,8 @@ This page will describe how to use the Python wrapper for Solenopsis once you ha
 <tr><td>git-destructive-push</td><td>Destructively pushes what has changed in git</td></tr>
 <tr><td>cached-destructive-push</td><td>Destructively pushes the DEPENDENT environment without refreshing the local cache</td></tr>
 <tr><td>git-push</td><td>Pushes to the files that have changed in git</td></tr>
-<tr><td>pull-full</td><td>Pulls from the DEPENDENT environment</td></tr>
-<tr><td>pull-full-to-master</td><td>Pulls from the DEPENDENT environment to the MASTER environment</td></tr>
+<tr><td>pull-full</td><td>Pulls from the DEPENDENT environment using members in package.xml that support the asterisk notation.</td></tr>
+<tr><td>pull-full-to-master</td><td>Pulls from the DEPENDENT environment to the MASTER environment.  For members in package.xml that do not support the asterisk notation, the master's files will be denoted appropriately.  These include dashboard, documents, email and reports.</td></tr>
 <tr><td>pull</td><td>Pulls from the DEPENDENT environment</td></tr>
 <tr><td>pull-to-master</td><td>Pulls from the DEPENDENT environment to the MASTER environment</td></tr>
 <tr><td>create</td><td>Creates files to be pushed to Salesforce<ul><li>page</li><li>class</li><li>test</li><li>webservice</li><li>class-trigger</li></ul></td></tr>
