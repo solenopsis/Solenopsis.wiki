@@ -3,7 +3,8 @@ Solenopsis uses a number of Ant based properties.  These properties can be overr
 <table>
 <tr><th>Property</th><th>Values</th><th>Default Value</th><th>Description</th></tr>
 <tr><td>solenopsis.ENVIRONMENTS</td><td/><td/><td>Space delimited names of orgs.  These will refer to the names of credentials files and environments.</th></tr>
-<tr><td>solenopsis.env.HOME</td><td/><td/><td>The root directory where all solenopsis credentials/env files will exist</td></tr>
+<tr><td>solenopsis.env.HOME</td><td/><td/><td>The root directory where all solenopsis env files exist.</td></tr>
+<tr><td>solenopsis.env.credentials.HOME</td><td/><td>solenopsis.env.HOME/credentials</td><td>The root directory where all solenopsis credentials files exist.</td></tr>
 <tr><td>solenopsis.env.MASTER</td><td/><td/><td>The name from solenopsis.ENVIRONMENTS that represents the master environment from which you will push or pull.</td></tr>
 <tr><td>solenopsis.env.DEPENDENT</td><td/><td/><td>The name from solenopsis.ENVIRONMENTS that represents the dependent environment from which you will push or pull.</td></tr>
 <tr><td>solenopsis.env.[name].HOME</td><td/><td>solenopsis.env.HOME/env/[name]</td><td>The location to store files for an org locally.</td></tr>
