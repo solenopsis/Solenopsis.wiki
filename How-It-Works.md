@@ -1,0 +1,1 @@
+This page describes how Solenopsis works and various concepts.
