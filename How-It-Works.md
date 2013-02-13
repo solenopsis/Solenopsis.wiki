@@ -29,5 +29,6 @@ url       = https://test.salesforce.com<br/>
 
 **_Adding more orgs is as simple as creating a new credentials property file and adding the name to the_** `solenopsis.ENVIRONMENTS` **_property!_**
 
-
+## What is the solenopsis.env.[name].HOME property?
+ 
 
