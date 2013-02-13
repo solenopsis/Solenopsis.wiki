@@ -21,13 +21,13 @@ All credentials files use the following properties:
 * token:  your security token for that org.
 * url:  the URL for login
 
-As an example, here is an example:<br/>
+As an example:<br/><br/>
 username = foo@alpha.com<br/>
 password  = my-bad-password<br/>
 token     = abCdEfGhIjKlMnOpQrStUv123<br/>
 url       = https://test.salesforce.com<br/>
 
-
+**_Adding more orgs is as simple as creating a new credentials property file and adding the name to the solenopsis.ENVIRONMENTS property!_**
 
 
 
