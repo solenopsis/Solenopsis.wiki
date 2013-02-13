@@ -11,5 +11,6 @@ The idea of a master and dependent environment depends upon the actions being pe
 ## Org Representation
 Solenopsis operates on local representations of your org, which are stored locally in the directory found in the property `solenopsis.env.HOME/env/[name]`.  The bracketed `name` represents a value in the space delimited list of values contained in the property `solenopsis.ENVIRONMENTS` which serves two purposes:
 
-1. As a name for the properties file containing your credentials for an org.  All credentials can be found in the directory as denoted in the property `solenopsis.env.credentials.HOME` and named `[name].properties` as the file extension.  The key/values of the credentials properties can be found below.
-2. As the child directory name to store the contents of your org in the directory name found in the property `solenopsis.env.HOME`.  When you push/pull, the dependent you operate upon
+1. As a name for the properties file containing your credentials for an org.  All credentials can be found in the directory as denoted in the property `solenopsis.env.credentials.HOME` and named `[name].properties`.  The key/values of the credentials properties can be found below.
+2. As the name of the directory to store the contents of your org.  All local copies of orgs are stored in the base directory name found in `solenopsis.env.HOME` - the org copy will be in a child directory entitled `[name]`.
+
