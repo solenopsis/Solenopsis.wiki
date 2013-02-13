@@ -14,3 +14,21 @@ Solenopsis operates on local representations of your org, which are stored local
 1. As a name for the properties file containing your credentials for an org.  All credentials can be found in the directory as denoted in the property `solenopsis.env.credentials.HOME` and named `[name].properties`.  The key/values of the credentials properties can be found below.
 2. As the name of the directory to store the contents of your org.  All local copies of orgs are stored in the base directory name found in `solenopsis.env.HOME` - the org copy will be in a child directory entitled `[name]`.
 
+## Credentials Property Structure
+All credentials files use the following properties:
+* username:  your username for that org.
+* password:  your password for that org.
+* token:  your security token for that org.
+* url:  the URL for login
+
+As an example, here is an example:<br/>
+username = foo@alpha.com<br/>
+password  = my-bad-password<br/>
+token     = abCdEfGhIjKlMnOpQrStUv123<br/>
+url       = https://test.salesforce.com<br/>
+
+
+
+
+
+
