@@ -27,8 +27,7 @@ password  = my-bad-password<br/>
 token     = abCdEfGhIjKlMnOpQrStUv123<br/>
 url       = https://test.salesforce.com<br/>
 
-**_Adding more orgs is as simple as creating a new credentials property file and adding the name to the solenopsis.ENVIRONMENTS property!_**
-
+**_Adding more orgs is as simple as creating a new credentials property file and adding the name to the_** `solenopsis.ENVIRONMENTS` **_property!_**
 
 
 
