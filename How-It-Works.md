@@ -55,9 +55,9 @@ All credentials files use the following properties:
             solenopsis.env.DEPENDENT  = mydev
             solenopsis.env.local.HOME = /home/myuser/dev/sfdc/src
       +- .solenopsis/
-         +- env
-            +- foo
-            +- bar
+         +- env/
+            +- foo/
+            +- prod/
          +- credentials/
             +- mydev.credentials
                +- username  = foo@alpha.com
