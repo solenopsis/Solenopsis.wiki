@@ -46,7 +46,7 @@ All credentials files use the following properties:
 ## Example
 
 Building upon the information above, below is an example representation of a Solenopsis setup/configuration.  You will notice:
-* A solenopsis properties file denoting the environments:  one sandbox, a production instance and a local development directory.
+* A solenopsis properties file denoting the environments:  one sandbox (`mydev`), a production instance (`prod`) and a local environment (development environment `local`).
 * Solenopsis will store both the production org in the directory `/home/myuser/.solenopsis/env/prod` and sandbox in `/home/myuser/.solenopsis/env/mydev`.
 * The development directory is `/home/myuser/dev/sfdc/src` and is denoted as the `local` environment and `master`.
 * There are two credentials files for the sandbox and production orgs as denoted in the directory `/home/myuser/.solenopsis/credentials`:  `prod.credentials` and `mydev.credenitals`.
