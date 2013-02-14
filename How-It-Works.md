@@ -9,10 +9,32 @@ The idea of a master and dependent environment depends upon the actions being pe
 * When pulling, you are always pulling from a dependent org - period.  _**There is no way to denote your local file system as a dependent environment!**_
 
 ## Org Representation
+
+### Local Files
+
 Solenopsis operates on representations of your org, which are stored locally in the directory found in the property `solenopsis.env.HOME/env/[name]`.  The bracketed `name` represents a value in the space delimited list of values contained in the property `solenopsis.ENVIRONMENTS` which serves two purposes:
 
 1. As a name for the properties file containing your credentials for an org.  All credentials can be found in the directory as denoted in the property `solenopsis.env.credentials.HOME` and named `[name].properties`.  The key/values of the credentials properties can be found below.
 2. As the name of the directory to store the contents of your org.  All local copies of orgs are stored in the base directory name found in `solenopsis.env.HOME` - the org copy will be in a child directory entitled `[name]`.
+
+### Explicitly Denote Where to Store Files 
+
+When Solenopsis looks for the files of an environment, it will refer to the property `solenopsis.env.[name].HOME`.  If this property is not defined, it defaults to `[solenopsis.env.HOME]/env/[name]`.
+
+You may notice that we refer to an environment entitled `local`.  This just happens to be the name we chose to denote our local development directory, which becomes our `master` environment.  You can choose any name you wish - but local seemed appropriate.
+
+## When are Properties Loaded?
+
+When you kick off any Solenopsis command, properties are applied in the following order:
+* Load those from `~/solenopsis.properties`.
+* Load those from the operating system.
+* Load those from `[solenopsis install dir]/ant/solenopsis-setup.xml`.
+* Load those from `[solenopsis install dir]/ant/rh-util.xml`.
+* Load those from `[solenopsis install dir]/ant/sfdc-util.xml`.
+
+Properties will not be overridden - so if you define your intention in `~/solenopsis.properties`, your value will "stick."
+
+_Please note:  some Ant properties will not be settable in operating systems as the notation may not adhere to acceptable standards - for example solenopsis.env.HOME is not settable in Linux._
 
 ## Credentials Property Structure
 All credentials files use the following properties:
@@ -30,6 +52,5 @@ url       = https://test.salesforce.com
 </pre>
 **_Adding more orgs is as simple as creating a new credentials property file and adding the name to the_** `solenopsis.ENVIRONMENTS` **_property!_**
 
-## What is the solenopsis.env.[name].HOME property?
- 
 
+ 
