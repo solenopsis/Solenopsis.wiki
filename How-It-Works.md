@@ -69,6 +69,9 @@ All credentials files use the following properties:
                   password  = my-extra-bad-password
                   token     = 1234567890AbCdEfGhIjKlMnO
                   url       = https://login.salesforce.com
+      +- dev/
+         +- sfdc/
+            +- src/
 </pre>
 **_Adding more orgs is as simple as creating a new credentials property file and adding the name to the_** `solenopsis.ENVIRONMENTS` **_property!_**
 
