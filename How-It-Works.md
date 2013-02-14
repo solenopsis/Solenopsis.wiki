@@ -26,6 +26,7 @@ You may notice that we refer to an environment entitled `local`.  This just happ
 ## When are Properties Loaded?
 
 When you kick off any Solenopsis command, properties are applied in the following order:
+* Load those from command line arguments (via -D Ant options).
 * Load those from `~/solenopsis.properties`.
 * Load those from the operating system.
 * Load those from `[solenopsis install dir]/ant/solenopsis-setup.xml`.
