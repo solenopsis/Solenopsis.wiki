@@ -43,7 +43,7 @@ All credentials files use the following properties:
 * token:  your security token for that org.
 * url:  the URL for login
 
-As an example:<br/><br/>
+As an example:
 <pre>
 username  = foo@alpha.com
 password  = my-bad-password
