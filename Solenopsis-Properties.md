@@ -6,6 +6,7 @@ Solenopsis uses a number of Ant based properties.  These properties can be overr
 <tr><td>solenopsis.env.HOME</td><td/><td/><td>The root directory where all solenopsis env files exist.</td></tr>
 <tr><td>solenopsis.env.credentials.HOME</td><td/><td>solenopsis.env.HOME/credentials</td><td>The root directory where all solenopsis credentials files exist.</td></tr>
 <tr><td>solenopsis.env.[name].HOME</td><td/><td>solenopsis.env.HOME/env/[name]</td><td>The location to store files for an org locally.</td></tr>
+<tr><td>solenopsis.temp.DIR</td><td/><td>java.io.tmpdir/user.name/solenopsis</td><td>Temporary scratch directory solenopsis uses to build things for pushing, pulling, etc.  By default it uses the Java system property, java.io.tmpdir (location for creating temporary files), the Java system property, user.name (user name of current user) and solenopsis.</td></tr>
 <tr><td>solenopsis.env.MASTER</td><td/><td/><td>The name from solenopsis.ENVIRONMENTS that represents the master environment from which you will push or pull.</td></tr>
 <tr><td>solenopsis.env.DEPENDENT</td><td/><td/><td>The name from solenopsis.ENVIRONMENTS that represents the dependent environment from which you will push or pull.</td></tr>
 <tr><td>sf.trace</td><td>true or false</td><td>false</td><td>When calling to Salesforce, will log the SOAP messages to the console.</td></tr>
