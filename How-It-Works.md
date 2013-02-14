@@ -43,12 +43,32 @@ All credentials files use the following properties:
 * token:  your security token for that org.
 * url:  the URL for login
 
-As an example:
+## Example
 <pre>
-username  = foo@alpha.com
-password  = my-bad-password
-token     = abCdEfGhIjKlMnOpQrStUv123
-url       = https://test.salesforce.com
+/
++- home/
+   +- myuser/
+      +- solenopsis.properties
+         +- solenopsis.ENVIRONMENTS   = mydev prod local
+            solenopsis.env.HOME       = /home/myuser/.solenopsis
+            solenopsis.env.MASTER     = local
+            solenopsis.env.DEPENDENT  = mydev
+            solenopsis.env.local.HOME = /home/myuser/dev/sfdc/src
+      +- .solenopsis/
+         +- env
+            +- foo
+            +- bar
+         +- credentials/
+            +- mydev.credentials
+               +- username  = foo@alpha.com
+                  password  = my-bad-password
+                  token     = abCdEfGhIjKlMnOpQrStUv123
+                  url       = https://test.salesforce.com
+            +- prod.credentials
+               +- username  = bar@alpha.com
+                  password  = my-extra-bad-password
+                  token     = 1234567890AbCdEfGhIjKlMnO
+                  url       = https://login.salesforce.com
 </pre>
 **_Adding more orgs is as simple as creating a new credentials property file and adding the name to the_** `solenopsis.ENVIRONMENTS` **_property!_**
 
