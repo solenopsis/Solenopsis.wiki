@@ -82,5 +82,6 @@ Building upon the information above, below is an example representation of a Sol
 </pre>
 **_Adding more orgs is as simple as creating a new credentials property file and adding the name to the_** `solenopsis.ENVIRONMENTS` **_property!_**
 
+Please click [here](https://github.com/solenopsis/Solenopsis/wiki/Configuration) for more information on configuration.
 
  
