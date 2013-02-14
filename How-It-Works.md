@@ -22,11 +22,12 @@ All credentials files use the following properties:
 * url:  the URL for login
 
 As an example:<br/><br/>
-username = foo@alpha.com<br/>
-password  = my-bad-password<br/>
-token     = abCdEfGhIjKlMnOpQrStUv123<br/>
-url       = https://test.salesforce.com<br/>
-
+<pre>
+username  = foo@alpha.com
+password  = my-bad-password
+token     = abCdEfGhIjKlMnOpQrStUv123
+url       = https://test.salesforce.com
+</pre>
 **_Adding more orgs is as simple as creating a new credentials property file and adding the name to the_** `solenopsis.ENVIRONMENTS` **_property!_**
 
 ## What is the solenopsis.env.[name].HOME property?
