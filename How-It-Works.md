@@ -62,21 +62,25 @@ Building upon the information above, below is an example representation of a Sol
             solenopsis.env.MASTER     = local
             solenopsis.env.DEPENDENT  = mydev
             solenopsis.env.local.HOME = /home/myuser/dev/sfdc/src
+
       +- .solenopsis/
          +- env/
             +- mydev/
             +- prod/
+
          +- credentials/
             +- mydev.credentials
                +- username  = foo@alpha.com
                   password  = my-bad-password
                   token     = abCdEfGhIjKlMnOpQrStUv123
                   url       = https://test.salesforce.com
+
             +- prod.credentials
                +- username  = bar@alpha.com
                   password  = my-extra-bad-password
                   token     = 1234567890AbCdEfGhIjKlMnO
                   url       = https://login.salesforce.com
+
       +- dev/
          +- sfdc/
             +- src/
