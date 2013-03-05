@@ -1,11 +1,3 @@
-## Initial fetch of environment
-
-After [configuring](Configuration) solenopsis, you need to pull down the environment to disk to start editing/deploying.
-
-Make sure you've created the `solenopsis.env.local.HOME` and then run `solenopsis pull-full-to-master`
-
-_**NOTE:**_ There are a few [caveats](Caveats) to using `pull-full-to-master`
-
 ## Recommended workflow for multiple users with git
 
 This workflow will keep your git repo clean and will make your life a lot easier for teams with multiple users. We recommend that each developer have their own developer sandbox that they do their development on. Then the code is pushed to a central full sandbox for testing. This pushing can be done via Jenkins with the aid of Solenopsis.
