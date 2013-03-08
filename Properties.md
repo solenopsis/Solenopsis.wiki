@@ -3,4 +3,5 @@ Solenopsis supports a number of Ant based properties across releases.  These pro
 <table>
 <tr><th>Property</th><th>Values</th><th>Default Value</th><th>Description</th></tr>
 <tr><td>solenopsis.version</td><td>Solenopsis release version(i.e. 1.1, 1.2, etc)</td><td>1.1</td><td>Allows you to specify which Solenopsis release to use.</td></tr>
+<tr><td>sf.version</td><td>Denotes the version of the Salesforce API to use.</td></tr>
 </table>
