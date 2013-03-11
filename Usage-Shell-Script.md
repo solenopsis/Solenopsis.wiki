@@ -10,10 +10,3 @@ The `bsolenopsis` shell script invokes Ant as if it were a Java application vs u
 
 Consider `bsolenopsis` a wrapper script to calling Ant.  You can mostly use it as you do Ant.  As a side note, Solenopsis ships with both Ant 1.8.4 and 1.9.0 (either value can be used with the --antversion command line option).
 
-## 1.1 Examples
-* bsolenopsis git-push
-* bsolenopsis --classpath /tmp/foo.jar destructive-push
-* bsolenopsis --antversion 1.9.0 push
-* bsolenopsis -f /home/user/someBuild.xml pull
-* bsolenopsis --classpath /tmp/foo.jar --antversion 1.9.0 -f --antversion 1.9.0 full-pull-to-master
-
