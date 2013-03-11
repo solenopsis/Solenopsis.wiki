@@ -27,3 +27,5 @@ Grab a copy of [install.sh](https://github.com/solenopsis/Solenopsis/blob/master
 
 If you have a copy of the Git repo, you can simply execute `install.sh` as follows:
 * [directory containing install.sh]/install.sh --local
+
+_Please note:  you need to be root when you run install.sh!_
