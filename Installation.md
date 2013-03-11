@@ -23,7 +23,7 @@ _NOTE: Steps 3 & 4 require root access.  If you are on a sudo enabled system, yo
 
 ### Manually Install Using install.sh
 
-Grab a copy of [install.sh](https://github.com/solenopsis/Solenopsis/blob/master/install.sh) and execute it.      If you provide no command line arguments, the Git repo will be cloned and all files will be copied and all appropriate symbolic links will be set up for you.
+Grab a copy of both [install.sh](https://github.com/solenopsis/Solenopsis/blob/master/install.sh) and[uninstall.sh](https://github.com/solenopsis/Solenopsis/blob/master/uninstall.sh).  and execute it.      If you provide no command line arguments, the Git repo will be cloned and all files will be copied and all appropriate symbolic links will be set up for you.
 
 If you have a copy of the Git repo, you can simply execute `install.sh` as follows:
 * [directory containing install.sh]/install.sh --local
