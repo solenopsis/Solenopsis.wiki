@@ -24,7 +24,7 @@ _NOTE: Steps 3 & 4 require root access.  If you are on a sudo enabled system, yo
 ### Manually Install Using install.sh
 
 Get a copy of the following files:
-* [install.sh](https://github.com/solenopsis/Solenopsis/blob/master/install.sh) - this is used to manually install and setup the appropriate symbolic links.  When executing, if no command line arguments are preset the git repo will be cloned.  If you use the command line option `--local` it is assumed you have a copy of the git repo and the file found near `install.sh` will be used upon installation.
+* [install.sh](https://github.com/solenopsis/Solenopsis/blob/master/install.sh) - this is used to manually install and setup the appropriate symbolic links.  When executing, if no command line arguments are present the git repo will be cloned.  If you use the command line option `--local` it is assumed you have a copy of the git repo and the file found near `install.sh` will be used upon installation.
 * [uninstall.sh](https://github.com/solenopsis/Solenopsis/blob/master/uninstall.sh) - this is used for uninstalling.  It is called by `install.sh` to remove any old copy of Solenopsis
 
 _Please note:  you need to be root when you run install.sh!_
