@@ -2,7 +2,7 @@ This page describes how to use the `bsolenopsis` shell script.
 
 ## Usage
 
-The `bsolenopsis` shell script invokes Ant as if it were a Java application vs using the Ant scripts.  It supports the following command line options:
+The `bsolenopsis` shell script invokes Ant as if it were a Java application vs using the shell scripts that come with Ant.  It supports the following command line options:
 * _optional:_  --classpath [colon delimited list of jars]
 * _optional defaults to 1.8.4:_  --antversion [version number]  
 * _optional defaults to /usr/share/solenopsis/ant/solenopsis.xml:_ -f [path to Ant script]/[script name] 
