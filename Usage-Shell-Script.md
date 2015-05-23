@@ -8,5 +8,10 @@ The `bsolenopsis` shell script invokes Ant as if it were a Java application vs u
 * _optional (defaults to /usr/share/solenopsis/ant/solenopsis.xml):_ -f [path to Ant script]/[script name] 
 * Any normal Ant command line options
 
-Consider `bsolenopsis` is a wrapper script to calling Ant.  You can mostly use it as you do Ant.  As a side note, Solenopsis ships with both Ant 1.8.4 and 1.9.1 (either value can be used with the --antversion command line option).
+If you need to adjust Java options, defining an environment variable entitled `JAVA_OPTS` will then be applied when `bsolenopsis` executes Java.  As an example, assume you wish to set the Java to 1MB:
+
+    export JAVA_OPTS="-Xms1024m"
+    bsolenopsis [normal options to bsolenopsis]
+
+Consider `bsolenopsis` is a wrapper script to calling Ant.  You can mostly use it as you do Ant.  As a side note, Solenopsis ships with both 1.9.1.
 
