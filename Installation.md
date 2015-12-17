@@ -19,7 +19,7 @@ _NOTE: Steps 3 & 4 require root access.  If you are on a sudo enabled system, yo
 1. Install the prerequisites of python, ant and optionally python-beatbox
 2. Checkout the [repo](https://github.com/solenopsis/Solenopsis) or extract the [zip](https://github.com/solenopsis/Solenopsis/zipball/master)/[tar](https://github.com/solenopsis/Solenopsis/tarball/master)
 3. Symlink (or move) the repo to /usr/share/solenopsis/ `ln -s /path/to/checkout /usr/share/solenopsis/`
-4. Symlink the solenopsis script into a bin directory `ln -s /usr/share/solenopsis/scripts/solenosis /usr/local/bin/solenopsis`
+4. Symlink the solenopsis script into a bin directory `ln -s /usr/share/solenopsis/scripts/solenopsis /usr/local/bin/solenopsis`
 
 ### Manually Install Using install.sh
 
