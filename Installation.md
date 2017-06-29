@@ -8,7 +8,7 @@ baseurl=http://rpm.solenopsis.org/
 enabled=1
 gpgcheck=</pre>
 
-Once done, you can now perform:  `yum update solenopsis`
+Once done, you can now perform:  `yum install solenopsis`
 
 ## Source
 
