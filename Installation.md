@@ -4,9 +4,9 @@ If you are using an RPM based system, you can build the RPM yourself with `rpmbu
 
 <pre>[solenopsis]
 name=Solenopsis
-baseurl=http://rpm.solenopsis.org/
+baseurl=http://dl.bintray.com/solenopsis/rpm/
 enabled=1
-gpgcheck=</pre>
+gpgcheck=0</pre>
 
 Once done, you can now perform:  `yum install solenopsis`
 
