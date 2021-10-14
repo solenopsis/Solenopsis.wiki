@@ -4,9 +4,11 @@ If you are using an RPM based system, you can build the RPM yourself with `rpmbu
 
 <pre>[solenopsis]
 name=Solenopsis
-baseurl=http://dl.bintray.com/solenopsis/rpm/
+baseurl=https://baltocdn.com/solenopsis/solenopsis/rpm/all
 enabled=1
-gpgcheck=0</pre>
+repo_gpgcheck=1
+gpgcheck=0
+gpgkey=https://baltocdn.com/solenopsis/signing.asc</pre>
 
 Once done, you can now perform:  `yum install solenopsis`
 
